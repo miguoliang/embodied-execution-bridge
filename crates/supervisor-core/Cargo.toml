@@ -1,0 +1,11 @@
+[package]
+name = "supervisor-core"
+version = "0.1.0"
+edition = "2021"
+description = "Deterministic Execution Supervisor core (v2.2 frozen spec). Pure std, zero dependencies."
+
+[dependencies]
+
+[[bin]]
+name = "bench_latency"
+path = "src/bin/bench_latency.rs"

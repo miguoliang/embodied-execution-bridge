@@ -1,0 +1,11 @@
+[package]
+name = "supervisor-ffi"
+version = "0.1.0"
+edition = "2021"
+description = "C-ABI shared library for the Deterministic Execution Supervisor."
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+supervisor-core = { path = "../supervisor-core" }
